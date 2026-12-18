@@ -200,7 +200,8 @@ debug.sf.treat_170m_as_sRGB=1
 ro.hardware.egl=adreno
 ro.hardware.vulkan=adreno
 ro.opengles.version=196610
-vendor.gralloc.disable_ubwc=0
+vendor.gralloc.disable_ubwc=1
+debug.gralloc.gfx_ubwc_disable=1
 
 # HVDCP
 persist.vendor.pps.disallowed=1
