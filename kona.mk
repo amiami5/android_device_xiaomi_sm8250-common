@@ -177,7 +177,7 @@ PRODUCT_PACKAGES += \
 # Display
 PRODUCT_PACKAGES += \
     libgsl_c2d_shim \
-    vendor.qti.hardware.display.composer-service
+    android.hardware.composer.hwc3-service.drm
 
 PRODUCT_PACKAGES += \
     android.hardware.graphics.mapper@3.0-impl-qti-display \
