@@ -164,6 +164,7 @@ firmware_directories /vendor/firmware_mnt/image/
 /dev/fastrpc-cdsp         0664   system     system
 /dev/fastrpc-sdsp         0664   system     system
 /dev/adsprpc-smd-secure   0644   system     system
+/dev/sdsprpc-smd          0644   system     system
 /dev/fastrpc-adsp-secure  0644   system     system
 /dev/fastrpc-cdsp-secure  0644   system     system
 /dev/fastrpc-sdsp-secure  0644   system     system
