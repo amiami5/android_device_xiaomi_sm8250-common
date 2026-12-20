@@ -23,4 +23,6 @@
     </Settings>
     <!-- Include Dolby Audio MediaCodecs -->
     <Include href="media_codecs_dolby_audio.xml" />
+    <!-- Include Mainline Venus V4L2 Codec2 -->
+    <Include href="media_codecs_c2.xml" />
 </MediaCodecs>
